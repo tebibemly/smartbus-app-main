@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "139556854701",
+    "project_id": "devm-a78b9",
+    "storage_bucket": "devm-a78b9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:139556854701:android:eb78c9e88477c087c19f24",
+        "android_client_info": {
+          "package_name": "com.example.smartbus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCsDjGysOGWQpYvHhKNjPofcnKBf_RsAw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
